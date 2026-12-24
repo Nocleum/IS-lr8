@@ -1,0 +1,15 @@
+{
+  "episode_id": "episode-4",
+  "mode": "react",
+  "duration_s": 0.0006715899999107933,
+  "events": [
+    {
+      "timestamp": "2026-12-24T02:38:15.047972+00:00",
+      "type": "episode_trace_start",
+      "episode_id": "episode-4",
+      "mode": "react",
+      "metadata": {}
+    }
+  ],
+  "summary": {}
+}

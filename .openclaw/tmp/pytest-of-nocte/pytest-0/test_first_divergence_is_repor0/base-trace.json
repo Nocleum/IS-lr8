@@ -1,0 +1,1 @@
+{"events": [{"type": "model_call", "kind": "react_action", "model": "model", "response_text": "search"}, {"type": "tool_call", "tool": "search", "arguments": {"query": "old"}, "result": "old result", "result_chars": 10}]}

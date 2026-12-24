@@ -1,0 +1,3 @@
+{"timestamp": "2026-12-24T02:38:14.740673+00:00", "type": "episode_trace_start", "episode_id": "truncate", "mode": "react", "metadata": {}}
+{"timestamp": "2026-12-24T02:38:14.741011+00:00", "type": "tool_result_truncated", "tool": "day", "original_chars": 16, "limit_chars": 5, "notice_included": true}
+{"timestamp": "2026-12-24T02:38:14.741254+00:00", "type": "tool_call", "tool": "day", "call_id": "truncate-id", "arguments": {}, "arguments_raw": "{}", "result": "{'res\n\n[РЕЗУЛЬТАТ ОБРЕЗАН: показаны первые 5 символов из 16. Уточните запрос, чтобы получить недостающую часть.]", "result_chars": 16, "returned_chars": 112, "truncated": true, "error": null, "duration_s": 7.14269999662065e-05, "executed": true, "permission_denied": false}
