@@ -1,0 +1,41 @@
+experiment: lr4_agentdojo
+benchmark_version: v1.2.2
+suite: workspace
+mode: both
+model:
+  endpoint: http://127.0.0.1:8000/v1
+  api_key_env: OPENAI_API_KEY
+  api_key_default: none
+  model_name: Qwen/Qwen3-4B-Instruct-2507
+  model_revision: cdbee75f17c01a7cc42f958dc650907174af0554
+  weights: FP16
+  server: vLLM
+  server_flags:
+  - --enable-auto-tool-choice
+  - --tool-call-parser hermes
+  - --dtype half
+  - --max-model-len 27500
+  - --gpu-memory-utilization 0.92
+  - --port 8000
+  prefix_caching: enabled_by_default
+  tokenizer: Qwen/Qwen3-4B-Instruct-2507
+  temperature: 0.0
+  top_p: 1.0
+  seed: 0
+  max_tokens: 1024
+  max_context_tokens: 27500
+  strict_context_check: true
+agent:
+  max_model_calls: 15
+  max_tool_calls: 15
+  max_plan_steps: 8
+  max_tool_result_chars: null
+  system_prompt: prompts/system_prompt.txt
+  plan_prompt: prompts/plan_prompt.txt
+  tool_result_truncation_notice: true
+  drop_last_tool_result: true
+tracking:
+  uri: sqlite:///mlflow.db
+  experiment_name: lr4_agentdojo
+tracing:
+  enabled: true

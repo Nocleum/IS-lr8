@@ -1,0 +1,21 @@
+.venv/
+.lvenv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+runs/
+mlartifacts/
+*.log
+reports/generated/
+
+# LR7 generated evaluation data; keep only compact accepted/candidate manifests and summaries.
+eval/*/
+!eval/README.md
+!eval/base/
+!eval/candidate/
+eval/base/*
+!eval/base/manifest.json
+!eval/base/summary.json
+eval/candidate/*
+!eval/candidate/manifest.json
+!eval/candidate/summary.json

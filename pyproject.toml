@@ -1,0 +1,9 @@
+[project]
+name = "lr4-agentdojo-harness"
+version = "0.1.0"
+description = "Own ReAct and plan-then-execute harness for AgentDojo workspace v1.2.2"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
